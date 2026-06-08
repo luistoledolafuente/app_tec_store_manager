@@ -1,0 +1,1003 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="gen-01-053">
+    <device id="retina6_12" orientation="portrait" appearance="light" />
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504" />
+        <capability name="Safe area layout guides" minToolsVersion="9.0" />
+        <capability name="System colors in document resources" minToolsVersion="11.0" />
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+    </dependencies>
+    <scenes>
+        
+        <scene sceneID="navSceneID">
+            <objects>
+                <navigationController id="gen-01-053" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gen-01-033">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54" />
+                        <autoresizingMask key="autoresizingMask" />
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gen-01-056" kind="relationship" relationship="rootViewController" id="gen-00-094" />
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-018" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-2048" y="0.0" />
+        </scene>
+        
+        <scene sceneID="loginSceneID">
+            <objects>
+                <viewController id="gen-01-056" customClass="LoginViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-01-018">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="TecStore Manager" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-098">
+                                <rect key="frame" x="16" y="262" width="361" height="40" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="gen-00-044" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30" />
+                                <color key="textColor" red="0.1176470588" green="0.2274509804" blue="0.54117647059999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Gestión Integral de Negocios" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-029">
+                                <rect key="frame" x="16" y="307" width="361" height="20" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="gen-00-014" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
+                                <color key="textColor" systemColor="secondaryLabelColor" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Usuario" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-057">
+                                <rect key="frame" x="30" y="377" width="333" height="48" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="gen-01-002" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                <textInputTraits key="textInputTraits" />
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-052">
+                                <rect key="frame" x="30" y="445" width="333" height="48" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="gen-01-022" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES" />
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-035">
+                                <rect key="frame" x="30" y="533" width="333" height="50" />
+                                <color key="backgroundColor" red="0.1176470588" green="0.2274509804" blue="0.54117647059999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="gen-00-088" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16" />
+                                <state key="normal" title="Ingresar">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="10" />
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="ingresarButtonTapped:" destination="gen-01-056" eventType="touchUpInside" id="gen-01-046" />
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-036">
+                                <rect key="frame" x="30" y="603" width="333" height="30" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="gen-00-097" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15" />
+                                <state key="normal" title="¿No tienes cuenta? Regístrate aquí">
+                                    <color key="titleColor" red="0.23137254900000001" green="0.50980392159999999" blue="0.96470588239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                </state>
+                                <connections>
+                                    <segue destination="gen-01-079" kind="show" id="gen-00-096" />
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-025" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-00-025" firstAttribute="trailing" secondItem="gen-01-035" secondAttribute="trailing" constant="30" id="gen-01-094" />
+                            <constraint firstItem="gen-01-052" firstAttribute="top" secondItem="gen-01-057" secondAttribute="bottom" constant="20" id="gen-02-000" />
+                            <constraint firstItem="gen-01-035" firstAttribute="leading" secondItem="gen-00-025" secondAttribute="leading" constant="30" id="gen-02-001" />
+                            <constraint firstItem="gen-01-052" firstAttribute="leading" secondItem="gen-00-025" secondAttribute="leading" constant="30" id="gen-02-004" />
+                            <constraint firstItem="gen-00-025" firstAttribute="trailing" secondItem="gen-01-036" secondAttribute="trailing" constant="30" id="gen-02-006" />
+                            <constraint firstItem="gen-00-025" firstAttribute="trailing" secondItem="gen-01-052" secondAttribute="trailing" constant="30" id="gen-02-010" />
+                            <constraint firstItem="gen-01-035" firstAttribute="top" secondItem="gen-01-052" secondAttribute="bottom" constant="40" id="gen-02-020" />
+                            <constraint firstItem="gen-01-036" firstAttribute="top" secondItem="gen-01-035" secondAttribute="bottom" constant="20" id="gen-02-026" />
+                            <constraint firstItem="gen-01-036" firstAttribute="leading" secondItem="gen-00-025" secondAttribute="leading" constant="30" id="gen-02-028" />
+                            <constraint firstItem="gen-00-029" firstAttribute="leading" secondItem="gen-00-025" secondAttribute="leading" constant="16" id="gen-02-045" />
+                            <constraint firstItem="gen-01-057" firstAttribute="leading" secondItem="gen-00-025" secondAttribute="leading" constant="30" id="gen-02-049" />
+                            <constraint firstItem="gen-01-057" firstAttribute="top" secondItem="gen-00-029" secondAttribute="bottom" constant="50" id="gen-02-068" />
+                            <constraint firstItem="gen-00-098" firstAttribute="top" secondItem="gen-00-025" secondAttribute="top" constant="90" id="gen-02-070" />
+                            <constraint firstItem="gen-00-025" firstAttribute="trailing" secondItem="gen-00-098" secondAttribute="trailing" constant="16" id="gen-02-088" />
+                            <constraint firstItem="gen-00-025" firstAttribute="trailing" secondItem="gen-01-057" secondAttribute="trailing" constant="30" id="gen-02-089" />
+                            <constraint firstItem="gen-00-029" firstAttribute="top" secondItem="gen-00-098" secondAttribute="bottom" constant="5" id="gen-02-092" />
+                            <constraint firstItem="gen-00-025" firstAttribute="trailing" secondItem="gen-00-029" secondAttribute="trailing" constant="16" id="gen-02-097" />
+                            <constraint firstItem="gen-00-098" firstAttribute="leading" secondItem="gen-00-025" secondAttribute="leading" constant="16" id="gen-03-006" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Ingresar" id="gen-00-027" />
+                    <connections>
+                        <outlet property="contrasenaTextField" destination="gen-01-052" id="gen-01-066" />
+                        <outlet property="usuarioTextField" destination="gen-01-057" id="gen-01-067" />
+                        <segue destination="gen-01-068" kind="show" identifier="toMainMenu" id="gen-00-063" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-003" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-1112" y="0.0" />
+        </scene>
+        
+        <scene sceneID="regSceneID">
+            <objects>
+                <viewController id="gen-01-079" customClass="RegisterUserViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-01-059">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Crear Cuenta" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-038">
+                                <rect key="frame" x="16" y="252" width="361" height="40" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="gen-00-083" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30" />
+                                <color key="textColor" red="0.1176470588" green="0.2274509804" blue="0.54117647059999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Nombre de Usuario" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-093">
+                                <rect key="frame" x="30" y="342" width="333" height="48" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="gen-00-042" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                <textInputTraits key="textInputTraits" />
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-081">
+                                <rect key="frame" x="30" y="410" width="333" height="48" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="gen-00-055" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES" />
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Confirmar Contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-002">
+                                <rect key="frame" x="30" y="478" width="333" height="48" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="gen-00-001" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES" />
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-065">
+                                <rect key="frame" x="30" y="566" width="333" height="50" />
+                                <color key="backgroundColor" red="0.1176470588" green="0.2274509804" blue="0.54117647059999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="gen-00-028" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16" />
+                                <state key="normal" title="Registrarse">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="10" />
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="registrarButtonTapped:" destination="gen-01-079" eventType="touchUpInside" id="gen-01-073" />
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-016">
+                                <rect key="frame" x="30" y="636" width="333" height="30" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="gen-00-005" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15" />
+                                <state key="normal" title="¿Ya tienes cuenta? Ingresa aquí">
+                                    <color key="titleColor" red="0.23137254900000001" green="0.50980392159999999" blue="0.96470588239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                </state>
+                                <connections>
+                                    <action selector="volverButtonTapped:" destination="gen-01-079" eventType="touchUpInside" id="gen-01-015" />
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-068" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-00-068" firstAttribute="trailing" secondItem="gen-00-065" secondAttribute="trailing" constant="30" id="gen-01-095" />
+                            <constraint firstItem="gen-00-068" firstAttribute="trailing" secondItem="gen-00-016" secondAttribute="trailing" constant="30" id="gen-02-002" />
+                            <constraint firstItem="gen-00-065" firstAttribute="top" secondItem="gen-00-002" secondAttribute="bottom" constant="40" id="gen-02-005" />
+                            <constraint firstItem="gen-00-002" firstAttribute="leading" secondItem="gen-00-068" secondAttribute="leading" constant="30" id="gen-02-007" />
+                            <constraint firstItem="gen-00-016" firstAttribute="leading" secondItem="gen-00-068" secondAttribute="leading" constant="30" id="gen-02-011" />
+                            <constraint firstItem="gen-00-065" firstAttribute="leading" secondItem="gen-00-068" secondAttribute="leading" constant="30" id="gen-02-012" />
+                            <constraint firstItem="gen-00-016" firstAttribute="top" secondItem="gen-00-065" secondAttribute="bottom" constant="20" id="gen-02-014" />
+                            <constraint firstItem="gen-00-068" firstAttribute="trailing" secondItem="gen-00-002" secondAttribute="trailing" constant="30" id="gen-02-023" />
+                            <constraint firstItem="gen-00-002" firstAttribute="top" secondItem="gen-00-081" secondAttribute="bottom" constant="20" id="gen-02-025" />
+                            <constraint firstItem="gen-00-068" firstAttribute="trailing" secondItem="gen-01-038" secondAttribute="trailing" constant="16" id="gen-02-034" />
+                            <constraint firstItem="gen-01-038" firstAttribute="top" secondItem="gen-00-068" secondAttribute="top" constant="80" id="gen-02-069" />
+                            <constraint firstItem="gen-00-068" firstAttribute="trailing" secondItem="gen-00-093" secondAttribute="trailing" constant="30" id="gen-02-071" />
+                            <constraint firstItem="gen-01-038" firstAttribute="leading" secondItem="gen-00-068" secondAttribute="leading" constant="16" id="gen-02-084" />
+                            <constraint firstItem="gen-00-093" firstAttribute="top" secondItem="gen-01-038" secondAttribute="bottom" constant="50" id="gen-02-093" />
+                            <constraint firstItem="gen-00-081" firstAttribute="leading" secondItem="gen-00-068" secondAttribute="leading" constant="30" id="gen-02-098" />
+                            <constraint firstItem="gen-00-081" firstAttribute="top" secondItem="gen-00-093" secondAttribute="bottom" constant="20" id="gen-03-003" />
+                            <constraint firstItem="gen-00-068" firstAttribute="trailing" secondItem="gen-00-081" secondAttribute="trailing" constant="30" id="gen-03-009" />
+                            <constraint firstItem="gen-00-093" firstAttribute="leading" secondItem="gen-00-068" secondAttribute="leading" constant="30" id="gen-03-011" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Registrarse" id="gen-00-072" />
+                    <connections>
+                        <outlet property="confirmarContrasenaTextField" destination="gen-00-002" id="gen-00-006" />
+                        <outlet property="contrasenaTextField" destination="gen-00-081" id="gen-01-011" />
+                        <outlet property="usuarioTextField" destination="gen-00-093" id="gen-01-010" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-017" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-210" y="417" />
+        </scene>
+        
+        <scene sceneID="menuSceneID">
+            <objects>
+                <viewController id="gen-01-068" customClass="MainMenuViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-01-039">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-065">
+                                <rect key="frame" x="20" y="462" width="166.66666666666666" height="110" />
+                                <color key="backgroundColor" red="0.1176470588" green="0.2274509804" blue="0.54117647059999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="110" id="gen-01-043" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18" />
+                                <state key="normal" title="Mapa / GPS">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="12" />
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <segue destination="gen-02-009" kind="show" identifier="toUbicacion" id="gen-01-089" />
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-070">
+                                <rect key="frame" x="206.66666666666663" y="462" width="166.33333333333337" height="110" />
+                                <color key="backgroundColor" red="0.1176470588" green="0.2274509804" blue="0.54117647059999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="110" id="gen-01-047" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18" />
+                                <state key="normal" title="Reportes">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="12" />
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <segue destination="gen-01-087" kind="show" identifier="toReportes" id="gen-01-077" />
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-045">
+                                <rect key="frame" x="20" y="592" width="353" height="110" />
+                                <color key="backgroundColor" red="0.97647058819999999" green="0.45098039220000002" blue="0.086274509799999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="110" id="gen-00-095" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18" />
+                                <state key="normal" title="Acerca de TecStore">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="12" />
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <segue destination="gen-01-063" kind="show" identifier="toAcercaDe" id="gen-01-037" />
+                                </connections>
+                            </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-logout">
+        <rect key="frame" x="20" y="653" width="353" height="110" />
+        <fontDescription key="fontDescription" type="boldSystem" pointSize="18" />
+        <state key="normal" title="Cerrar Sesión">
+            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+        </state>
+        <connections>
+            <action selector="cerrarSesionButtonTapped:" destination="gen-01-068" eventType="touchUpInside" id="con-01-lgo" />
+        </connections>
+    </button></subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-045" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-01-045" firstAttribute="leading" secondItem="gen-00-045" secondAttribute="leading" constant="20" id="gen-01-099" />
+                            <constraint firstItem="gen-00-045" firstAttribute="trailing" secondItem="gen-01-045" secondAttribute="trailing" constant="20" id="gen-02-015" />
+                            <constraint firstItem="gen-01-045" firstAttribute="top" secondItem="gen-01-065" secondAttribute="bottom" constant="20" id="gen-02-016" />
+                            <constraint firstItem="gen-01-070" firstAttribute="leading" secondItem="gen-01-065" secondAttribute="trailing" constant="20" id="gen-02-017" />
+                            <constraint firstItem="gen-01-070" firstAttribute="width" secondItem="gen-01-065" secondAttribute="width" id="gen-02-029" />
+                            <constraint firstItem="gen-00-045" firstAttribute="trailing" secondItem="gen-01-070" secondAttribute="trailing" constant="20" id="gen-02-039" />
+                            <constraint firstItem="gen-01-065" firstAttribute="leading" secondItem="gen-00-045" secondAttribute="leading" constant="20" id="gen-03-005" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Menú Principal" id="gen-00-046">
+                        <barButtonItem key="rightBarButtonItem" title="Salir" id="gen-00-051">
+                            <connections>
+                                <action selector="cerrarSesionButtonTapped:" destination="gen-01-068" id="gen-00-021" />
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="acercaDeButton" destination="gen-01-045" id="con-00-001" />
+                        <outlet property="reportesButton" destination="gen-01-070" id="con-00-005" />
+                        <outlet property="ubicacionButton" destination="gen-01-065" id="con-00-006" />
+                        <outlet property="cerrarSesionButton" destination="gen-01-logout" id="con-01-out" /></connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-011" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-256" y="-631" />
+        </scene>
+        
+        <scene sceneID="prodListSceneID">
+            <objects>
+                <viewController id="gen-00-086" customClass="ProductosListViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-00-057">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <searchBar contentMode="redraw" placeholder="Buscar producto por nombre..." translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-035">
+                                <rect key="frame" x="0.0" y="172" width="393" height="64" />
+                                <textInputTraits key="textInputTraits" />
+                            </searchBar>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-036">
+                                <rect key="frame" x="16" y="246" width="361" height="32" />
+                                <segments>
+                                    <segment title="Todos" />
+                                </segments>
+                                <connections>
+                                    <action selector="filterChanged:" destination="gen-00-086" eventType="valueChanged" id="gen-00-033" />
+                                </connections>
+                            </segmentedControl>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-037">
+                                <rect key="frame" x="0.0" y="287" width="393" height="448" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="ProductoCell" textLabel="gen-01-020" detailTextLabel="gen-00-078" style="IBUITableViewCellStyleSubtitle" id="gen-01-081">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="51" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="gen-01-081" id="gen-01-093">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="51" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="gen-01-020">
+                                                    <rect key="frame" x="20" y="10" width="25" height="14.333333333333334" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0" />
+                                                    <nil key="textColor" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="gen-00-078">
+                                                    <rect key="frame" x="19.999999999999996" y="26.333333333333332" width="43.666666666666664" height="14.333333333333334" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0" />
+                                                    <nil key="textColor" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-007" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-00-007" firstAttribute="bottom" secondItem="gen-00-037" secondAttribute="bottom" id="gen-02-022" />
+                            <constraint firstItem="gen-00-007" firstAttribute="trailing" secondItem="gen-00-036" secondAttribute="trailing" constant="16" id="gen-02-033" />
+                            <constraint firstItem="gen-00-036" firstAttribute="top" secondItem="gen-00-035" secondAttribute="bottom" constant="10" id="gen-02-035" />
+                            <constraint firstItem="gen-00-007" firstAttribute="trailing" secondItem="gen-00-037" secondAttribute="trailing" id="gen-02-056" />
+                            <constraint firstItem="gen-00-036" firstAttribute="leading" secondItem="gen-00-007" secondAttribute="leading" constant="16" id="gen-02-058" />
+                            <constraint firstItem="gen-00-035" firstAttribute="leading" secondItem="gen-00-007" secondAttribute="leading" id="gen-02-061" />
+                            <constraint firstItem="gen-00-037" firstAttribute="top" secondItem="gen-00-036" secondAttribute="bottom" constant="10" id="gen-02-080" />
+                            <constraint firstItem="gen-00-035" firstAttribute="top" secondItem="gen-00-007" secondAttribute="top" id="gen-02-090" />
+                            <constraint firstItem="gen-00-007" firstAttribute="trailing" secondItem="gen-00-035" secondAttribute="trailing" id="gen-02-095" />
+                            <constraint firstItem="gen-00-037" firstAttribute="leading" secondItem="gen-00-007" secondAttribute="leading" id="gen-03-001" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Productos" id="gen-00-048">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="gen-00-099">
+                            <connections>
+                                <action selector="agregarButtonTapped:" destination="gen-00-086" id="gen-01-060" />
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="categoriaSegmentedControl" destination="gen-00-036" id="gen-01-051" />
+                        <outlet property="searchBar" destination="gen-00-035" id="gen-00-089" />
+                        <outlet property="tableView" destination="gen-00-037" id="gen-01-001" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-013" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="518" y="-1415" />
+        </scene>
+        
+        <scene sceneID="cliListSceneID">
+            <objects>
+                <viewController id="gen-01-007" customClass="ClientesListViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-00-076">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <searchBar contentMode="redraw" placeholder="Buscar cliente por DNI o Nombre..." translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-039">
+                                <rect key="frame" x="0.0" y="172" width="393" height="64" />
+                                <textInputTraits key="textInputTraits" />
+                            </searchBar>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-041">
+                                <rect key="frame" x="0.0" y="236" width="393" height="50" />
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mostrar solo Clientes Activos" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-092">
+                                        <rect key="frame" x="16" y="16" width="204.66666666666666" height="18" />
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-028">
+                                        <rect key="frame" x="316" y="11" width="63" height="28" />
+                                        <connections>
+                                            <action selector="estadoFilterChanged:" destination="gen-01-007" eventType="valueChanged" id="gen-01-031" />
+                                        </connections>
+                                    </switch>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="gen-00-022" />
+                                    <constraint firstItem="gen-00-092" firstAttribute="leading" secondItem="gen-00-041" secondAttribute="leading" constant="16" id="gen-02-040" />
+                                    <constraint firstAttribute="trailing" secondItem="gen-01-028" secondAttribute="trailing" constant="16" id="gen-02-060" />
+                                    <constraint firstItem="gen-01-028" firstAttribute="centerY" secondItem="gen-00-041" secondAttribute="centerY" id="gen-02-066" />
+                                    <constraint firstItem="gen-00-092" firstAttribute="centerY" secondItem="gen-00-041" secondAttribute="centerY" id="gen-03-000" />
+                                </constraints>
+                            </view>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-054">
+                                <rect key="frame" x="0.0" y="286" width="393" height="449" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="ClienteCell" textLabel="gen-01-003" detailTextLabel="gen-00-085" style="IBUITableViewCellStyleSubtitle" id="gen-01-083">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="51" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="gen-01-083" id="gen-01-084">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="51" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="gen-01-003">
+                                                    <rect key="frame" x="20" y="10" width="25" height="14.333333333333334" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0" />
+                                                    <nil key="textColor" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="gen-00-085">
+                                                    <rect key="frame" x="19.999999999999996" y="26.333333333333332" width="43.666666666666664" height="14.333333333333334" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0" />
+                                                    <nil key="textColor" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-012" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-00-012" firstAttribute="bottom" secondItem="gen-00-054" secondAttribute="bottom" id="gen-02-003" />
+                            <constraint firstItem="gen-00-054" firstAttribute="leading" secondItem="gen-00-012" secondAttribute="leading" id="gen-02-041" />
+                            <constraint firstItem="gen-00-039" firstAttribute="leading" secondItem="gen-00-012" secondAttribute="leading" id="gen-02-044" />
+                            <constraint firstItem="gen-00-012" firstAttribute="trailing" secondItem="gen-00-054" secondAttribute="trailing" id="gen-02-050" />
+                            <constraint firstItem="gen-00-041" firstAttribute="leading" secondItem="gen-00-012" secondAttribute="leading" id="gen-02-057" />
+                            <constraint firstItem="gen-00-041" firstAttribute="top" secondItem="gen-00-039" secondAttribute="bottom" id="gen-02-062" />
+                            <constraint firstItem="gen-00-012" firstAttribute="trailing" secondItem="gen-00-039" secondAttribute="trailing" id="gen-02-065" />
+                            <constraint firstItem="gen-00-012" firstAttribute="trailing" secondItem="gen-00-041" secondAttribute="trailing" id="gen-02-087" />
+                            <constraint firstItem="gen-00-054" firstAttribute="top" secondItem="gen-00-041" secondAttribute="bottom" id="gen-02-094" />
+                            <constraint firstItem="gen-00-039" firstAttribute="top" secondItem="gen-00-012" secondAttribute="top" id="gen-03-004" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Clientes" id="gen-00-070">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="gen-01-019">
+                            <connections>
+                                <action selector="agregarButtonTapped:" destination="gen-01-007" id="gen-01-055" />
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="estadoSwitch" destination="gen-01-028" id="gen-01-074" />
+                        <outlet property="searchBar" destination="gen-00-039" id="gen-00-084" />
+                        <outlet property="tableView" destination="gen-00-054" id="gen-01-021" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-020" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="1433" y="-1165" />
+        </scene>
+        
+        <scene sceneID="vtaListSceneID">
+            <objects>
+                <viewController id="gen-01-005" customClass="VentasListViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-00-074">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <searchBar contentMode="redraw" placeholder="Buscar ventas por nombre de cliente..." translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-050">
+                                <rect key="frame" x="0.0" y="172" width="393" height="64" />
+                                <textInputTraits key="textInputTraits" />
+                            </searchBar>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-059">
+                                <rect key="frame" x="16" y="246" width="361" height="32" />
+                                <segments>
+                                    <segment title="Todas" />
+                                </segments>
+                                <connections>
+                                    <action selector="filterChanged:" destination="gen-01-005" eventType="valueChanged" id="gen-00-043" />
+                                </connections>
+                            </segmentedControl>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-040">
+                                <rect key="frame" x="0.0" y="287" width="393" height="448" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="VentaCell" textLabel="gen-01-014" detailTextLabel="gen-00-091" style="IBUITableViewCellStyleSubtitle" id="gen-01-080">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="51" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="gen-01-080" id="gen-01-085">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="51" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="gen-01-014">
+                                                    <rect key="frame" x="20" y="10" width="25" height="14.333333333333334" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0" />
+                                                    <nil key="textColor" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="gen-00-091">
+                                                    <rect key="frame" x="19.999999999999996" y="26.333333333333332" width="43.666666666666664" height="14.333333333333334" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0" />
+                                                    <nil key="textColor" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-009" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-00-009" firstAttribute="bottom" secondItem="gen-00-040" secondAttribute="bottom" id="gen-02-018" />
+                            <constraint firstItem="gen-00-059" firstAttribute="leading" secondItem="gen-00-009" secondAttribute="leading" constant="16" id="gen-02-042" />
+                            <constraint firstItem="gen-00-050" firstAttribute="leading" secondItem="gen-00-009" secondAttribute="leading" id="gen-02-048" />
+                            <constraint firstItem="gen-00-040" firstAttribute="top" secondItem="gen-00-059" secondAttribute="bottom" constant="10" id="gen-02-051" />
+                            <constraint firstItem="gen-00-040" firstAttribute="leading" secondItem="gen-00-009" secondAttribute="leading" id="gen-02-052" />
+                            <constraint firstItem="gen-00-009" firstAttribute="trailing" secondItem="gen-00-040" secondAttribute="trailing" id="gen-02-072" />
+                            <constraint firstItem="gen-00-050" firstAttribute="top" secondItem="gen-00-009" secondAttribute="top" id="gen-02-073" />
+                            <constraint firstItem="gen-00-009" firstAttribute="trailing" secondItem="gen-00-059" secondAttribute="trailing" constant="16" id="gen-02-083" />
+                            <constraint firstItem="gen-00-059" firstAttribute="top" secondItem="gen-00-050" secondAttribute="bottom" constant="10" id="gen-02-085" />
+                            <constraint firstItem="gen-00-009" firstAttribute="trailing" secondItem="gen-00-050" secondAttribute="trailing" id="gen-02-091" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Ventas" id="gen-00-067">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="gen-01-006">
+                            <connections>
+                                <action selector="registrarVentaButtonTapped:" destination="gen-01-005" id="gen-01-048" />
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="rangoFechaSegmentedControl" destination="gen-00-059" id="gen-01-061" />
+                        <outlet property="searchBar" destination="gen-00-050" id="gen-00-077" />
+                        <outlet property="tableView" destination="gen-00-040" id="gen-01-027" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-015" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2621" y="-1165" />
+        </scene>
+        
+        <scene sceneID="busqSceneID">
+            <objects>
+                <viewController id="gen-01-078" customClass="BusquedasViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-01-032">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-038">
+                                <rect key="frame" x="16" y="182" width="361" height="32" />
+                                <segments>
+                                    <segment title="Productos" />
+                                </segments>
+                                <connections>
+                                    <action selector="tipoBusquedaChanged:" destination="gen-01-078" eventType="valueChanged" id="gen-00-031" />
+                                </connections>
+                            </segmentedControl>
+                            <searchBar contentMode="redraw" placeholder="Buscar..." translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-030">
+                                <rect key="frame" x="0.0" y="223" width="393" height="64" />
+                                <textInputTraits key="textInputTraits" />
+                            </searchBar>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-032">
+                                <rect key="frame" x="0.0" y="287" width="393" height="448" />
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" />
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="BusquedaCell" textLabel="gen-01-025" detailTextLabel="gen-00-079" style="IBUITableViewCellStyleSubtitle" id="gen-01-088">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="51" />
+                                        <autoresizingMask key="autoresizingMask" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="gen-01-088" id="gen-01-086">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="51" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="gen-01-025">
+                                                    <rect key="frame" x="20" y="10" width="25" height="14.333333333333334" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0" />
+                                                    <nil key="textColor" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="gen-00-079">
+                                                    <rect key="frame" x="19.999999999999996" y="26.333333333333332" width="43.666666666666664" height="14.333333333333334" />
+                                                    <autoresizingMask key="autoresizingMask" />
+                                                    <fontDescription key="fontDescription" type="system" pointSize="0.0" />
+                                                    <nil key="textColor" />
+                                                    <nil key="highlightedColor" />
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-049" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-00-049" firstAttribute="bottom" secondItem="gen-00-032" secondAttribute="bottom" id="gen-02-030" />
+                            <constraint firstItem="gen-00-049" firstAttribute="trailing" secondItem="gen-00-030" secondAttribute="trailing" id="gen-02-038" />
+                            <constraint firstItem="gen-00-049" firstAttribute="trailing" secondItem="gen-00-038" secondAttribute="trailing" constant="16" id="gen-02-046" />
+                            <constraint firstItem="gen-00-032" firstAttribute="leading" secondItem="gen-00-049" secondAttribute="leading" id="gen-02-055" />
+                            <constraint firstItem="gen-00-038" firstAttribute="leading" secondItem="gen-00-049" secondAttribute="leading" constant="16" id="gen-02-059" />
+                            <constraint firstItem="gen-00-030" firstAttribute="top" secondItem="gen-00-038" secondAttribute="bottom" constant="10" id="gen-02-074" />
+                            <constraint firstItem="gen-00-032" firstAttribute="top" secondItem="gen-00-030" secondAttribute="bottom" id="gen-02-077" />
+                            <constraint firstItem="gen-00-038" firstAttribute="top" secondItem="gen-00-049" secondAttribute="top" constant="10" id="gen-02-086" />
+                            <constraint firstItem="gen-00-049" firstAttribute="trailing" secondItem="gen-00-032" secondAttribute="trailing" id="gen-03-008" />
+                            <constraint firstItem="gen-00-030" firstAttribute="leading" secondItem="gen-00-049" secondAttribute="leading" id="gen-03-010" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Consultas Generales" id="gen-00-060" />
+                    <connections>
+                        <outlet property="searchBar" destination="gen-00-030" id="gen-00-090" />
+                        <outlet property="tableView" destination="gen-00-032" id="gen-01-016" />
+                        <outlet property="tipoBusquedaSegmentedControl" destination="gen-00-038" id="gen-01-064" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-010" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="3587" y="-632" />
+        </scene>
+        
+        <scene sceneID="ubSceneID">
+            <objects>
+                <viewController id="gen-02-009" customClass="UbicacionViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-01-071">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Buscando señal GPS..." textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-009">
+                                <rect key="frame" x="16" y="182" width="361" height="18" />
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15" />
+                                <nil key="highlightedColor" />
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Dirección de referencia / Nombre local" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-030">
+                                <rect key="frame" x="16" y="215" width="245" height="40" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="gen-00-073" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                <textInputTraits key="textInputTraits" />
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-026">
+                                <rect key="frame" x="277" y="215" width="100" height="40" />
+                                <color key="backgroundColor" red="0.97647058819999999" green="0.45098039220000002" blue="0.086274509799999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="gen-00-066" />
+                                    <constraint firstAttribute="width" constant="100" id="gen-00-069" />
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="14" />
+                                <state key="normal" title="Guardar">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="8" />
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="registrarUbicacionTapped:" destination="gen-02-009" eventType="touchUpInside" id="gen-01-029" />
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-023">
+                                <rect key="frame" x="0.0" y="275" width="393" height="460" />
+                                <color key="backgroundColor" systemColor="systemGray6Color" />
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-080" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-00-023" firstAttribute="leading" secondItem="gen-00-080" secondAttribute="leading" id="gen-01-098" />
+                            <constraint firstItem="gen-00-080" firstAttribute="trailing" secondItem="gen-00-023" secondAttribute="trailing" id="gen-02-024" />
+                            <constraint firstItem="gen-00-080" firstAttribute="bottom" secondItem="gen-00-023" secondAttribute="bottom" id="gen-02-027" />
+                            <constraint firstItem="gen-00-080" firstAttribute="trailing" secondItem="gen-01-009" secondAttribute="trailing" constant="16" id="gen-02-043" />
+                            <constraint firstItem="gen-01-030" firstAttribute="leading" secondItem="gen-00-080" secondAttribute="leading" constant="16" id="gen-02-064" />
+                            <constraint firstItem="gen-01-009" firstAttribute="top" secondItem="gen-00-080" secondAttribute="top" constant="10" id="gen-02-075" />
+                            <constraint firstItem="gen-01-030" firstAttribute="centerY" secondItem="gen-01-026" secondAttribute="centerY" id="gen-02-076" />
+                            <constraint firstItem="gen-01-009" firstAttribute="leading" secondItem="gen-00-080" secondAttribute="leading" constant="16" id="gen-02-079" />
+                            <constraint firstItem="gen-01-026" firstAttribute="top" secondItem="gen-01-009" secondAttribute="bottom" constant="15" id="gen-02-082" />
+                            <constraint firstItem="gen-01-026" firstAttribute="leading" secondItem="gen-01-030" secondAttribute="trailing" constant="16" id="gen-02-099" />
+                            <constraint firstItem="gen-00-023" firstAttribute="top" secondItem="gen-01-026" secondAttribute="bottom" constant="20" id="gen-03-002" />
+                            <constraint firstItem="gen-00-080" firstAttribute="trailing" secondItem="gen-01-026" secondAttribute="trailing" constant="16" id="gen-03-007" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Ubicación y Mapa" id="gen-01-000" />
+                    <connections>
+                        <outlet property="infoLabel" destination="gen-01-009" id="gen-01-017" />
+                        <outlet property="mapContainerView" destination="gen-00-023" id="gen-01-041" />
+                        <outlet property="referenceTextField" destination="gen-01-030" id="gen-01-042" />
+                        <outlet property="saveButton" destination="gen-01-026" id="gen-01-013" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-026" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2917" y="-35" />
+        </scene>
+        
+        <scene sceneID="repSceneID">
+            <objects>
+                <viewController id="gen-01-087" customClass="ReportesViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-01-050">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-052">
+                                <rect key="frame" x="0.0" y="172" width="393" height="563" />
+                                <color key="backgroundColor" systemColor="systemGray6Color" />
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-075" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-00-052" firstAttribute="leading" secondItem="gen-00-075" secondAttribute="leading" id="gen-01-082" />
+                            <constraint firstItem="gen-00-052" firstAttribute="top" secondItem="gen-00-075" secondAttribute="top" id="gen-01-090" />
+                            <constraint firstItem="gen-00-075" firstAttribute="bottom" secondItem="gen-00-052" secondAttribute="bottom" id="gen-01-091" />
+                            <constraint firstItem="gen-00-075" firstAttribute="trailing" secondItem="gen-00-052" secondAttribute="trailing" id="gen-01-092" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Estadísticas" id="gen-00-071" />
+                    <connections>
+                        <outlet property="containerView" destination="gen-00-052" id="gen-00-008" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-019" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="1654" y="-61" />
+        </scene>
+        
+        <scene sceneID="aboutSceneID">
+            <objects>
+                <viewController id="gen-01-063" customClass="AcercaDeViewController" customModule="TecStoreManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gen-01-024">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-004">
+                                <rect key="frame" x="24" y="256" width="345" height="340" />
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="square.grid.3x3.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="gen-01-044">
+                                        <rect key="frame" x="132" y="24" width="80" height="80" />
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMaxY="YES" />
+                                        <color key="tintColor" red="0.1176470588" green="0.2274509804" blue="0.54117647059999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="TecStore Manager" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-087">
+                                        <rect key="frame" x="16" y="124" width="313" height="27" />
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES" />
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="22" />
+                                        <color key="textColor" red="0.1176470588" green="0.2274509804" blue="0.54117647059999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Curso: Desarrollo de Aplicaciones Móviles" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-061">
+                                        <rect key="frame" x="16" y="171" width="313" height="38" />
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES" />
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16" />
+                                        <nil key="textColor" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Docente: Integrante del Staff" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-047">
+                                        <rect key="frame" x="16" y="229" width="313" height="18" />
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                        <color key="textColor" systemColor="secondaryLabelColor" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Alumno: Toledo - 5to Ciclo" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gen-00-058">
+                                        <rect key="frame" x="16" y="267" width="313" height="18" />
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES" />
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15" />
+                                        <color key="textColor" systemColor="secondaryLabelColor" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="340" id="gen-00-062" />
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gen-00-034" />
+                        <color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98431372549999996" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="gen-01-004" firstAttribute="centerX" secondItem="gen-01-024" secondAttribute="centerX" id="gen-02-032" />
+                            <constraint firstItem="gen-00-034" firstAttribute="trailing" secondItem="gen-01-004" secondAttribute="trailing" constant="24" id="gen-02-037" />
+                            <constraint firstItem="gen-01-004" firstAttribute="leading" secondItem="gen-00-034" secondAttribute="leading" constant="24" id="gen-02-047" />
+                            <constraint firstItem="gen-01-004" firstAttribute="centerY" secondItem="gen-01-024" secondAttribute="centerY" id="gen-02-067" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Acerca de" id="gen-00-024" />
+                    <connections>
+                        <outlet property="appTitleLabel" destination="gen-00-087" id="gen-00-082" />
+                        <outlet property="containerView" destination="gen-01-004" id="gen-01-012" />
+                        <outlet property="courseLabel" destination="gen-00-061" id="gen-00-064" />
+                        <outlet property="studentLabel" destination="gen-00-058" id="gen-00-056" />
+                        <outlet property="teacherLabel" destination="gen-00-047" id="gen-00-053" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gen-00-004" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="517" y="104" />
+        </scene>
+        
+        <scene sceneID="tabBarSceneID">
+            <objects>
+                <tabBarController storyboardIdentifier="tab-00-bar" id="tab-00-bar" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="tab-00-tbb">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49" />
+                        <autoresizingMask key="autoresizingMask" />
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+                    </tabBar>
+                    <connections>
+                        <segue destination="nav-00-prd" kind="relationship" relationship="viewControllers" id="rel-00-prd" />
+                        <segue destination="nav-00-cli" kind="relationship" relationship="viewControllers" id="rel-00-cli" />
+                        <segue destination="nav-00-vnt" kind="relationship" relationship="viewControllers" id="rel-00-vnt" />
+                        <segue destination="nav-00-bsq" kind="relationship" relationship="viewControllers" id="rel-00-bsq" />
+                        <segue destination="nav-00-men" kind="relationship" relationship="viewControllers" id="rel-00-men" />
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="plh-00-bar" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-300" y="1000" />
+        </scene>
+        
+        <scene sceneID="sce-nv-prd">
+            <objects>
+                <navigationController id="nav-00-prd" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Productos" image="bag.fill" catalog="system" id="tbi-00-prd" />
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="bar-00-prd">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54" />
+                        <autoresizingMask key="autoresizingMask" />
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gen-00-086" kind="relationship" relationship="rootViewController" id="seg-rt-prd" />
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="plh-00-prd" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="500" y="1000" />
+        </scene>
+        
+        <scene sceneID="sce-nv-cli">
+            <objects>
+                <navigationController id="nav-00-cli" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Clientes" image="person.2.fill" catalog="system" id="tbi-00-cli" />
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="bar-00-cli">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54" />
+                        <autoresizingMask key="autoresizingMask" />
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gen-01-007" kind="relationship" relationship="rootViewController" id="seg-rt-cli" />
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="plh-00-cli" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="1200" y="1000" />
+        </scene>
+        
+        <scene sceneID="sce-nv-vnt">
+            <objects>
+                <navigationController id="nav-00-vnt" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Ventas" image="cart.fill" catalog="system" id="tbi-00-vnt" />
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="bar-00-vnt">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54" />
+                        <autoresizingMask key="autoresizingMask" />
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gen-01-005" kind="relationship" relationship="rootViewController" id="seg-rt-vnt" />
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="plh-00-vnt" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="1900" y="1000" />
+        </scene>
+        
+        <scene sceneID="sce-nv-bsq">
+            <objects>
+                <navigationController id="nav-00-bsq" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Búsquedas" image="magnifyingglass" catalog="system" id="tbi-00-bsq" />
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="bar-00-bsq">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54" />
+                        <autoresizingMask key="autoresizingMask" />
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gen-01-078" kind="relationship" relationship="rootViewController" id="seg-rt-bsq" />
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="plh-00-bsq" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="2600" y="1000" />
+        </scene>
+        
+        <scene sceneID="sce-nv-men">
+            <objects>
+                <navigationController id="nav-00-men" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Más" image="ellipsis.circle.fill" catalog="system" id="tbi-00-men" />
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="bar-00-men">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54" />
+                        <autoresizingMask key="autoresizingMask" />
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gen-01-068" kind="relationship" relationship="rootViewController" id="seg-rt-men" />
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="plh-00-men" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="3300" y="1000" />
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        
+        
+        
+        
+        <segue reference="seg-rt-men" />
+    </inferredMetricsTieBreakers>
+    <resources>
+        <image name="bag.fill" catalog="system" width="128" height="128" />
+        <image name="cart.fill" catalog="system" width="128" height="102" />
+        <image name="ellipsis.circle.fill" catalog="system" width="128" height="123" />
+        <image name="magnifyingglass" catalog="system" width="128" height="117" />
+        <image name="person.2.fill" catalog="system" width="128" height="86" />
+        <image name="square.grid.3x3.fill" catalog="system" width="128" height="113" />
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB" />
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+        </systemColor>
+        <systemColor name="systemGray6Color">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+        </systemColor>
+    </resources>
+</document>

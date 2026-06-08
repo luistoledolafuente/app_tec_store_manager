@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="1" systemVersion="11A491" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithCloudKit="false" userDefinedModelVersionIdentifier="">
+    <entity name="Usuario" representedClassName="Usuario" syncable="YES" codeGenerationType="class">
+        <attribute name="nombreUsuario" optional="NO" attributeType="String"/>
+        <attribute name="contrasena" optional="NO" attributeType="String"/>
+    </entity>
+    <entity name="Producto" representedClassName="Producto" syncable="YES" codeGenerationType="class">
+        <attribute name="codigo" optional="NO" attributeType="String"/>
+        <attribute name="nombre" optional="NO" attributeType="String"/>
+        <attribute name="categoria" optional="NO" attributeType="String"/>
+        <attribute name="precio" optional="NO" attributeType="Double" defaultValueString="0.0"/>
+        <attribute name="stock" optional="NO" attributeType="Integer 32" defaultValueString="0"/>
+        <attribute name="fechaRegistro" optional="NO" attributeType="Date"/>
+        <attribute name="estado" optional="NO" attributeType="Boolean" defaultValueString="YES"/>
+        <attribute name="imagen" optional="YES" attributeType="String"/>
+        <relationship name="ventas" optional="YES" toMany="YES" destinationEntity="Venta" inverseName="producto" inverseEntity="Venta"/>
+    </entity>
+    <entity name="Cliente" representedClassName="Cliente" syncable="YES" codeGenerationType="class">
+        <attribute name="dni" optional="NO" attributeType="String"/>
+        <attribute name="nombres" optional="NO" attributeType="String"/>
+        <attribute name="apellidos" optional="NO" attributeType="String"/>
+        <attribute name="telefono" optional="YES" attributeType="String"/>
+        <attribute name="correo" optional="YES" attributeType="String"/>
+        <attribute name="direccion" optional="YES" attributeType="String"/>
+        <attribute name="estado" optional="NO" attributeType="Boolean" defaultValueString="YES"/>
+        <attribute name="imagen" optional="YES" attributeType="String"/>
+        <relationship name="ventas" optional="YES" toMany="YES" destinationEntity="Venta" inverseName="cliente" inverseEntity="Venta"/>
+    </entity>
+    <entity name="Venta" representedClassName="Venta" syncable="YES" codeGenerationType="class">
+        <attribute name="id" optional="NO" attributeType="String"/>
+        <attribute name="fecha" optional="NO" attributeType="Date"/>
+        <attribute name="cantidad" optional="NO" attributeType="Integer 32" defaultValueString="1"/>
+        <attribute name="precioUnitario" optional="NO" attributeType="Double" defaultValueString="0.0"/>
+        <attribute name="subtotal" optional="NO" attributeType="Double" defaultValueString="0.0"/>
+        <attribute name="igv" optional="NO" attributeType="Double" defaultValueString="0.0"/>
+        <attribute name="total" optional="NO" attributeType="Double" defaultValueString="0.0"/>
+        <relationship name="cliente" optional="NO" maxCount="1" destinationEntity="Cliente" inverseName="ventas" inverseEntity="Cliente"/>
+        <relationship name="producto" optional="NO" maxCount="1" destinationEntity="Producto" inverseName="ventas" inverseEntity="Producto"/>
+    </entity>
+    <entity name="Ubicacion" representedClassName="Ubicacion" syncable="YES" codeGenerationType="class">
+        <attribute name="latitud" optional="NO" attributeType="Double" defaultValueString="0.0"/>
+        <attribute name="longitud" optional="NO" attributeType="Double" defaultValueString="0.0"/>
+        <attribute name="direccionReferencia" optional="YES" attributeType="String"/>
+        <attribute name="fechaRegistro" optional="NO" attributeType="Date"/>
+    </entity>
+</model>
